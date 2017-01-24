@@ -1,34 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [1.0 BOARD REFERENCE](#10-board-reference)
-- [2.0 FIRST STEPS](#20-first-steps)
-  - [2.1 Hardware required](#21-hardware-required)
-  - [2.2 Software required](#22-software-required)
-  - [2.3 First setup](#23-first-setup)
-- [3.0 COMMUNICATE WITH ARTIK](#30-communicate-with-artik)
-  - [3.1 Setup guides needed](#31-setup-guides-needed)
-  - [3.2 Node red configuration (Fedora)](#32-node-red-configuration-fedora)
-- [4.0 WRITING YOUR OWN NODE-RED APPLICATION](#40-writing-your-own-node-red-application)
-- [5.0 LED EXAMPLE](#50-led-example)
-  - [5.1 Enable/Configure](#51-enableconfigure)
-  - [5.2 Attach them](#52-attach-them)
-  - [5.3 Configure serial port](#53-configure-serial-port)
-  - [5.4 Set led color](#54-set-led-color)
-  - [5.5 Trying it out](#55-trying-it-out)
-  - [5.6 See kitra response](#56-see-kitra-response)
-- [6.0 PREPARING ARTIK.CLOUD](#60-preparing-artikcloud)
-- [7.0 SENSOR EXAMPLE](#70-sensor-example)
-- [8.0 OTHER EXAMPLES](#80-other-examples)
-- [9.0 FIRMWARE UPGRADE](#90-firmware-upgrade)
-- [10.0 TURN OFF](#100-turn-off)
-- [11.0 KNOW ISSUES](#110-know-issues)
-- [12.0 NOTICES](#120-notices)
-- [13.0 DISCLAIMERS](#130-disclaimers)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 
 ## 1.0 BOARD REFERENCE
 
@@ -347,7 +316,7 @@ You may also be intrested in upgrading the to the lastest Kitra firmware, check 
 
 2.  To turn off Kitra push the power button for 8 seconds until you hear the beep sound stopping. If you hear a double-beep that means you released the button too soon.
 
-## 11.0 KNOW ISSUES
+## 11.0 KNOWN ISSUES
 
 -   If you plug the device before turning on the kitra, you see no data
     coming from the Artik. In these case, you need to unplug the
@@ -363,6 +332,7 @@ You may also be intrested in upgrading the to the lastest Kitra firmware, check 
 - Lithium battery pack must be protected by external housing of the final product which KITRA board will be used
 
 ## 13.0 DISCLAIMERS
+
 Products and specifications discussed herein are for reference purposes only. All information discussed herein is provided on an "AS IS" basis, without warranties of any kind. This document and all information discussed herein remain the sole and exclusive property of Rush Up. No license of any patent, copyright, mask work, trademark or any other intellectual property right is granted by one party to the other party under this document, by implication, estoppel or other-wise.
 Rush Up products are not intended for use in life support, critical care, medical, safety equipment, or similar applications where product failure could result in loss of life or personal or physical harm, or any military or defense application, or any governmental procurement to which special terms or provisions may apply. For updates or additional information about Rush Up products, contact Rush Up office. All brand names, trademarks and registered trademarks belong to their respective owners.
 Rush Up is a trademark of FAE srl and FAE++ srl.

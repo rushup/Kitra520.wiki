@@ -57,3 +57,9 @@ The upgrade failed or you are still in bootloader mode.
 **How can i go out from bootloader mode?**
 
 Shutdown Artik, Kitra and restart Kitra with a short press on the user button. If Kitra has a valid firmware programmed it will run that, if not it will stay in bootloader mode.
+
+## 4.0 DISCLAIMERS
+
+Products and specifications discussed herein are for reference purposes only. All information discussed herein is provided on an "AS IS" basis, without warranties of any kind. This document and all information discussed herein remain the sole and exclusive property of Rush Up. No license of any patent, copyright, mask work, trademark or any other intellectual property right is granted by one party to the other party under this document, by implication, estoppel or other-wise. 
+Rush Up products are not intended for use in life support, critical care, medical, safety equipment, or similar applications where product failure could result in loss of life or personal or physical harm, or any military or defense application, or any governmental procurement to which special terms or provisions may apply. For updates or additional information about Rush Up products, contact Rush Up office. All brand names, trademarks and registered trademarks belong to their respective owners.
+Rush Up is a trademark of FAE srl and FAE++ srl.
