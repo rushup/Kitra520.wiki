@@ -9,7 +9,7 @@
 - [4 PROTOCOL DESCRIPTION](#4-protocol-description)
   - [4.1 Command structure](#41-command-structure)
   - [4.2 Checksum calculation](#42-checksum-calculation)
-- [5 KITRA INPUT](#5-kitra-input)
+- [5 STM32 PROTOCOL INPUT](#5-stm32-protocol-input)
   - [5.1 SYSTEM COMMAND](#51-system-command)
     - [5.1.1 Change Baud Rate](#511-change-baud-rate)
     - [5.1.2 Get firmware version](#512-get-firmware-version)
@@ -28,13 +28,13 @@
     - [5.3.3 Change configuration](#533-change-configuration)
     - [5.3.4 Read last sample](#534-read-last-sample)
     - [5.3.5 Set notification](#535-set-notification)
-  - [DIGITAL OUPUT & PWM COMMAND](#digital-ouput--pwm-command)
+  - [5.4 DIGITAL OUPUT & PWM COMMAND](#54-digital-ouput--pwm-command)
     - [5.4.1 Enable/Disable](#541-enabledisable)
     - [5.4.2 Change state](#542-change-state)
     - [5.4.3 Init/Configure PWM](#543-initconfigure-pwm)
     - [5.4.4 Change mode PWM](#544-change-mode-pwm)
   - [5.5 CAPACITIVE TOUCH COMMAND](#55-capacitive-touch-command)
-    - [5.5.1 Enable/Disable](#551-enable-disable)
+    - [5.5.1 Enable Disable](#551-enable-disable)
     - [5.5.2 Read state](#552-read-state)
     - [5.5.3 Configure notifications](#553-configure-notifications)
     - [5.5.4 Configure](#554-configure)
@@ -76,7 +76,7 @@
   - [5.15 I2C COMMAND](#515-i2c-command)
     - [5.15.1 Read I2C](#5151-read-i2c)
     - [5.15.2 Write I2C](#5152-write-i2c)
-- [6 KITRA OUTPUT](#6-kitra-output)
+- [6 STM32 PROTOCOL OUTPUT](#6-stm32-protocol-output)
   - [6.1  SYSTEM COMMAND](#61--system-command)
     - [6.1.1 Power up](#611-power-up)
     - [6.1.2 Acknoledgment](#612-acknoledgment)
@@ -123,7 +123,7 @@
 ![alt text](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_schema1.png "Schema 1")
 
 # 2 KITRA SYSTEM BLOCK DIAGRAM
-![alt text](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_schema2.png "Schema 2")
+![alt text](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_schema2.png "Schema 2").
 
 # 3 INTRODUCTION
 
@@ -167,12 +167,12 @@ string. Commands are followed by a 8bit checksum and ended with \< CR \>\< LF
 receivers. Every field of the packet must be ordered as shown in the command
 table, it is possible to leave fields empty if they are optional.
 
-`Ex.$KITRA,523,2,1,1,,,*1F< CR >< LF >` **valid** 
+`Ex.$KITRA,523,2,1,1,,,*1F< CR >< LF >` **valid**
 
-`Ex.$KITRA,523,2,1,1*33< CR ><LF >` **valid**  
+`Ex.$KITRA,523,2,1,1*33< CR ><LF >` **valid**
 
 Communication is mostly master-slave, except for start command, errors and
-notifications. 
+notifications.
 
 ## 4.2 Checksum calculation
 
@@ -209,12 +209,14 @@ function getChecksum(packet)
 
 [Online calculator](http://www.hhhh.org/wiml/proj/nmeaxor.html)
 
-# 5 KITRA INPUT
+# 5 STM32 PROTOCOL INPUT
 
-Command sent from the high level stack to the real time system. For every
-**non-polling** input command mcu will respond with an acknowledgment packet.
+Serial command sent from the high level stack to the real time system. For every
+**non-polling** input command the stm32 will answer with an acknowledgment packet.
 
-For every command there is a table to describe it, if the CMD field is bold that means that the field is mandatory, if it isn't then its an optional field.
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_input.png "STM32 Input").
+
+We describe every command with a table, if the CMD field is bold that means that the field is mandatory, if it isn't then it's an optional field.
 
 Check the Kitra-COM introduction to see how to handle optional field.
 
@@ -398,7 +400,7 @@ Configure notification for new packet and threshold interrupt of the analog pin 
 | threshold\_level                 | INTEGER     | 0             |
 | threshold\_notification\_enabled | BOOLEAN     | 0             |
 
-## DIGITAL OUPUT & PWM COMMAND
+## 5.4 DIGITAL OUPUT & PWM COMMAND
 
 ### 5.4.1 Enable/Disable
 
@@ -1003,10 +1005,13 @@ Not bold fields for 16bit address must be left as optional or the command won't 
 | data2                  | HEX BYTE (8bit)     | AA                                        |
 | data3                  | HEX BYTE (8bit)     | AA                                        |
 
-# 6 KITRA OUTPUT
+# 6 STM32 PROTOCOL OUTPUT
+
 Command sent from the real time system to the high level stack. All the response command follow a master-slave relation (mcu is the slave) but power up, error and notification are async.
 
-For every command there is a table to describe it, if the CMD field is bold that means that the field is mandatory, if it isn't then its an optional field.
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_output.png "STM32 Output").
+
+We describe every command with a table, if the CMD field is bold that means that the field is mandatory, if it isn't then it's an optional field.
 
 Check the Kitra-COM introduction to see how to handle optional field.
 
