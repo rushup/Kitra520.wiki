@@ -2,8 +2,8 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [1 KITRA COMPUTING BLOCK DIAGRAM](#1-kitra-computing-block-diagram)
-- [2 KITRA SYSTEM BLOCK DIAGRAM](#2-kitra-system-block-diagram)
+- [1 KITRA520 COMPUTING BLOCK DIAGRAM](#1-kitra520-computing-block-diagram)
+- [2 KITRA520 SYSTEM BLOCK DIAGRAM](#2-kitra520-system-block-diagram)
 - [3 INTRODUCTION](#3-introduction)
   - [3.1 Parameters](#31-parameters)
 - [4 PROTOCOL DESCRIPTION](#4-protocol-description)
@@ -16,8 +16,8 @@
     - [5.1.3 Start fw upgrade](#513-start-fw-upgrade)
     - [5.1.4 Reserved](#514-reserved)
     - [5.1.5 Get kitra status](#515-get-kitra-status)
-    - [5.1.6 Kitra reset](#516-kitra-reset)
-    - [5.1.7 Kitra sleep](#517-kitra-sleep)
+    - [5.1.6 Kitra520 reset](#516-kitra520-reset)
+    - [5.1.7 Kitra520 sleep](#517-kitra520-sleep)
   - [5.2 DIGITAL INPUT COMMAND](#52-digital-input-command)
     - [5.2.1 Enable/Disable](#521-enabledisable)
     - [5.2.2 Read state](#522-read-state)
@@ -119,17 +119,17 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 
-# 1 KITRA COMPUTING BLOCK DIAGRAM
+# 1 KITRA520 COMPUTING BLOCK DIAGRAM
 
 ![Schema 1](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_schema1.png "Schema 1")
 
-# 2 KITRA SYSTEM BLOCK DIAGRAM
+# 2 KITRA520 SYSTEM BLOCK DIAGRAM
 
 ![Schema 2](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_schema2.png "Schema 2")
 
 # 3 INTRODUCTION
 
-The KITRA platform is made of two computational level: the first one is real
+The KITRA520 platform is made of two computational level: the first one is real
 time and the second one is high level processing. The real time section is on an
 STM32F411 microcontroller and its role is to handle low level drivers and
 communicate with embedded modules like Artik 5. The high level computing, based on ARTIK 5
@@ -150,7 +150,7 @@ but only send commands and read answers.
 
 # 4 PROTOCOL DESCRIPTION
 
-KITRA protocol enables you to control low level peripherals connected to a real
+KITRA520 protocol enables you to control low level peripherals connected to a real
 time system through high level messages, providing **direct** and **managed**
 modes. Both modes are high level: direct expect you to manually manage data,
 managed mode manages data for you using built-in patterns and provide the final
@@ -260,9 +260,9 @@ Get kitra statuses, for example battery status.
 |--------|-------------|------|
 | **id** | **INTEGER** | 515  |
 
-### 5.1.6 Kitra reset
+### 5.1.6 Kitra520 reset
 
-Resets the Kitra board.
+Resets the Kitra520 board.
 This command also reboots Artik without any power off sequence, it can be dangerous for the file system.
 Before sending this command you must put Artik in a secure state.
 
@@ -279,10 +279,10 @@ Before sending this command you must put Artik in a secure state.
 
 *Only from firmware V1*
 
-### 5.1.7 Kitra sleep
+### 5.1.7 Kitra520 sleep
 
-Sends Kitra to deep sleep mode. Kitra will go to an unreachable state, allowing
-very low power consuption. Useful if you need Kitra only to power Artik.
+Sends Kitra520 to deep sleep mode. Kitra520 will go to an unreachable state, allowing
+very low power consuption. Useful if you need Kitra520 only to power Artik.
 
 | CMD    | TYPE        | CODE |
 |--------|-------------|------|
@@ -566,7 +566,7 @@ After configuring haptic you must start it with the change mode command.
 
 ## 5.7 PROXIMITY & LUX
 
-Kitra board embeds two proximity sensors:
+Kitra520 board embeds two proximity sensors:
 - VL53L0X (pin 1): Proximity sensor for long dinstance measurement. Up to 2 meters on appropriate enviroment condition.
 - VL6180X (pin 2): Proximity sensor for short distance measurement and light. This sensor is also used with enviroment commands when reading light.
 
