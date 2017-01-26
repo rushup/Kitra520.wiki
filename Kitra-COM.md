@@ -120,10 +120,12 @@
 
 
 # 1 KITRA COMPUTING BLOCK DIAGRAM
-![alt text](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_schema1.png "Schema 1")
+
+![Schema 1](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_schema1.png "Schema 1")
 
 # 2 KITRA SYSTEM BLOCK DIAGRAM
-![alt text](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_schema2.png "Schema 2").
+
+![Schema 2](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_schema2.png "Schema 2")
 
 # 3 INTRODUCTION
 
@@ -214,7 +216,7 @@ function getChecksum(packet)
 Serial command sent from the high level stack to the real time system. For every
 **non-polling** input command the stm32 will answer with an acknowledgment packet.
 
-![](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_input.png "STM32 Input").
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_input.png "STM32 Input")
 
 We describe every command with a table, if the CMD field is bold that means that the field is mandatory, if it isn't then it's an optional field.
 
@@ -1009,7 +1011,7 @@ Not bold fields for 16bit address must be left as optional or the command won't 
 
 Command sent from the real time system to the high level stack. All the response command follow a master-slave relation (mcu is the slave) but power up, error and notification are async.
 
-![](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_output.png "STM32 Output").
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/kitra-com-res/kitra_output.png "STM32 Output")
 
 We describe every command with a table, if the CMD field is bold that means that the field is mandatory, if it isn't then it's an optional field.
 
