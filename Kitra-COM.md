@@ -1063,6 +1063,18 @@ CMD | TYPE | CODE
 
 Firmware version start from 0.
 
+The extra field is a 16bit value used to hold subversion information and manufacturer data for custom firmwares.
+
+bit | description
+--- | ---
+0 - 7| Subversion
+7 - 8| Beta
+8 - 16| Custom firmware identification
+
+The official Kitra-COM firmware has 0 as firmware identification.
+
+**Note** Bootloader from V1 (bootloader firmware, KitraIAP_VX.bin) answer to this command too with a fixed extra value of 0xFFFF.
+
 ### 6.1.5 Get kitra520 status response
 
 CMD | TYPE | CODE
