@@ -1067,7 +1067,7 @@ The extra field is a 16bit value used to hold subversion information and manufac
 
 bit | description
 --- | ---
-0 - 7| Subversion
+1 - 7| Subversion
 7 - 8| Beta
 8 - 16| Custom firmware identification
 
