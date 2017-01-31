@@ -84,7 +84,7 @@ $ npm install -g node-red
 $ npm install -g node-red-contrib-kitra
 ```
 
-Node-red-kitra520 is a node-red extenson to demonstrate kitra-com
+node-red-contrib-kitra is a node-red extenson to demonstrate kitra-com
 communication. Artik communicates with Kitra520 through a serial protocol
 (kitra-com) with NMEA-style protocol. For more informations check the
 Kitra-COM document.
