@@ -46,11 +46,19 @@ is charged, battery LED will be off.
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/getting-started-res/image1.4.jpg)
 
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/res/warning.png)  **IMPORTANT SAFETY NOTE**
+
+Do not let the battery connected dangling!
+Since the battery is connected to the KITRA 520 board through the connector it is mandatory that the battery is mechanically fastened to the an external support because the KITRA 520 battery connector cannot act as mechanical holder otherwise the battery connections can be damaged and cause the battery cable short circuit with potential damage of the board.
+
+
 -  Plug the micro-usb battery cable if you want to prevent discharging of the battery.
 
 -  Push the power button on the Kitra520 for 2 seconds and then release it (you should hear a beep sound confirming that firmware has started).
 
 -  Wait some seconds and then plug the debug micro-usb to a computer.
+
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/res/warning.png)  **IMPORTANT FUNCTIONAL NOTE**
 
 It's important to plug the debug usb cable AFTER you've powered on Kitra520 the first time or you won't be able to attach any terminal. If you did that just unplug and replug the usb cable.
 
