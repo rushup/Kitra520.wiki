@@ -3,12 +3,12 @@
 ## 1.0 Requirements
 - Programming utility KitraFirmwareUpgrade_VX.out builded for Artik5
 - Firmware you want to program (Kitra_VX.bin)
-- No application using Kitra serial must be running
+- No application using Kitra520 serial must be running
 
 Check the [main repository](https://github.com/rushup/kitra520) if you miss something.
 
 *Warning:*
-If your Kitra board has a firmware version 0, it may be unsafe to upgrade the firmware because when going into bootloader mode Kitra shutdowns Artik too fast, without allowing a safe power down. New versions have a 20 seconds delay to allow a power off, but if a process is stuck an unsafe shutdown may happend even with new firmware version.
+If your Kitra520 board has a firmware version 0, it may be unsafe to upgrade the firmware because when going into bootloader mode Kitra shutdowns Artik too fast, without allowing a safe power down. New versions have a 20 seconds delay to allow a power off, but if a process is stuck an unsafe shutdown may happend even with new firmware version.
 What can happend is a very rare file system corruption, so backup your data before doing any update. If that happended you can re-flash your rootfs via fastboot/usb, check [reflash fedora via fastboot](https://github.com/rushup/kitra520/wiki/Reflash-fedora-via-fastboot)
 
 ## 2.0 Steps

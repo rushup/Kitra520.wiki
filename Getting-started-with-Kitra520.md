@@ -13,7 +13,7 @@
 
 -   Artik 520 IoT module with Fedora preloaded
 
--   Kitra board with battery
+-   Kitra520 board with battery
 
 -   2 micro-usb cables
 
@@ -27,7 +27,7 @@
 
 ### 2.3 First setup
 
-We recommend charging the battery of the kitra board before doing
+We recommend charging the battery of the kitra520 board before doing
 anything.
 
 The micro-usb reserved for charging is the one close to the battery
@@ -36,23 +36,23 @@ is charged, battery LED will be off.
 
 -  All micro-usb cables must be unplugged
 
--  Plug onto Kitra the Artik 520 IoT module.
+-  Plug onto Kitra520the Artik 520 IoT module.
 
 -  Plug the antenna
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/getting-started-res/image1.5.jpg)
 
--  Plug the battery to the Kitra board
+-  Plug the battery to the Kitra520board
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/getting-started-res/image1.4.jpg)
 
 -  Plug the micro-usb battery cable if you want to prevent discharging of the battery.
 
--  Push the power button on the Kitra for 2 seconds and then release it (you should hear a beep sound confirming that firmware has started).
+-  Push the power button on the Kitra520 for 2 seconds and then release it (you should hear a beep sound confirming that firmware has started).
 
 -  Wait some seconds and then plug the debug micro-usb to a computer.
 
-It's important to plug the debug usb cable AFTER you've powered on Kitra the first time or you won't be able to attach any terminal. If you did that just unplug and replug the usb cable.
+It's important to plug the debug usb cable AFTER you've powered on Kitra520 the first time or you won't be able to attach any terminal. If you did that just unplug and replug the usb cable.
 
 ## 3.0 COMMUNICATE WITH ARTIK
 
@@ -62,7 +62,7 @@ It's important to plug the debug usb cable AFTER you've powered on Kitra the fir
 
 If you don't see any virtual COM port avaiable, try installing "FT232 Virtual COM port driver" provided in the "Software required" paragraph.
 
-If during the boot the system is stuck with an **"eth0: ff"** error, you have plugged an Artik  that has not been purchased with the Kitra board.
+If during the boot the system is stuck with an **"eth0: ff"** error, you have plugged an Artik  that has not been purchased with the Kitra520 board.
 To fix the issue we need to replace the dtb file, check the [*Replacing the device tree via fastboot*](https://github.com/rushup/kitra520/wiki/Replacing-the-device-tree-via-fastboot) guide.
 
 -   Guide for Wifi [*click here*](https://developer.artik.io/documentation/developer-guide/ethernet-wifi/wifi.html)
@@ -84,8 +84,8 @@ $ npm install -g node-red
 $ npm install -g node-red-contrib-kitra
 ```
 
-Node-red-kitra is a node-red extenson to demonstrate kitra-com
-communication. Artik communicates with Kitra through a serial protocol
+Node-red-kitra520 is a node-red extenson to demonstrate kitra-com
+communication. Artik communicates with Kitra520 through a serial protocol
 (kitra-com) with NMEA-style protocol. For more informations check the
 Kitra-COM document.
 
@@ -111,27 +111,27 @@ added in the list, under kitra\_input and kitra\_output category.
 
 ## 4.0 WRITING YOUR OWN NODE-RED APPLICATION
 
-After the installation of the node-red-contrib-kitra package, you will
-see at the left side panel a list of kitra nodes. Those help you parsing
-the communication to the KITRA board.
+After the installation of the node-red-contrib-kitra520 package, you will
+see at the left side panel a list of kitra520 nodes. Those help you parsing
+the communication to the KITRA520 board.
 
-Kitra communicates with Artik through the serial-based KITRA-COM
+Kitra520 communicates with Artik through the serial-based KITRA-COM
 protocol, so the node-red module will create a string to send through
 the serial port or accept a string as input providing parsing and
 checksum calculations.
 
 Node-red already has a module for handling serial communication, so you
-should use it to redirect output or input of Kitra nodes.
+should use it to redirect output or input of Kitra520 nodes.
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/getting-started-res/image5.png)
 
 As you can see, nodes split in three categories:
 
--   *Kitra input: nodes used to handle Kitra to Artik messages*
+-   *Kitra520 input: nodes used to handle Kitra520 to Artik messages*
 
--   *Kitra output: nodes used to handle Artik to kitra messages*
+-   *Kitra520 output: nodes used to handle Artik to kitra520 messages*
 
--   *Kitra utility: not used for messages, may help to handle some
+-   *Kitra520 utility: not used for messages, may help to handle some
     sensor-typical calculations *
 
 *(Ex. adc conversion for ntc)*
@@ -152,7 +152,7 @@ command.
 
 ### 5.1 Enable/Configure
 
-Drag into the flow an inject node, an output kitra enable node (in this
+Drag into the flow an inject node, an output kitra520 enable node (in this
 example we are using a node used to enable a single rgb led) and a
 serial output node.
 
@@ -206,9 +206,9 @@ Doing so, you will enable an rgb led but you will see nothing.
 
 Press now the other inject module and see what happens.
 
-### 5.6 See kitra response
+### 5.6 See kitra520 response
 
-Kitra answers to every command with a response or an acknowledge, to see
+Kitra520 answers to every command with a response or an acknowledge, to see
 it add a serial input node and a debug node:
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/getting-started-res/image13.png)
@@ -219,12 +219,12 @@ Re-deploy your flow and see kitra’s responses in the debug tab:
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/getting-started-res/image14.png)
 
-Receiving temperature, proximity or other values from Kitra the
+Receiving temperature, proximity or other values from Kitra520 the
 procedure is very similar, instead to attach the serial port input node
-to a debug node, attach it to a kitra input node instead.
+to a debug node, attach it to a kitra520 input node instead.
 
 You will be able to see an example in the next chapter, showing you how
-to read a sensor value from Kitra and sending it to the Artik cloud.
+to read a sensor value from Kitra520 and sending it to the Artik cloud.
 
 ## 6.0 PREPARING ARTIK.CLOUD
 
@@ -253,7 +253,7 @@ Try to run it by pressing on the first inject node, and then the second.
 
 You should see in the debug tab the proximity value in millimeters.
 
-Put your hand on the top of the kitra board and send again the read
+Put your hand on the top of the kitra520 board and send again the read
 command, you will see that it has a lower value.
 
 **Connecting to artik.cloud:**
@@ -308,13 +308,13 @@ If you prefer C or other languages check this library: [kitra-com-lib](https://g
 
 ## 9.0 FIRMWARE UPGRADE
 
-You may also be intrested in upgrading the to the lastest Kitra firmware, check the [*Firmware upgrade*](https://github.com/rushup/kitra520/wiki/Firmware-upgrade) guide.
+You may also be intrested in upgrading the to the lastest Kitra520 firmware, check the [*Firmware upgrade*](https://github.com/rushup/kitra520/wiki/Firmware-upgrade) guide.
 
 ## 10.0 TURN OFF
 
 1.  To turn off Artik you must send the command *shutdown now* (via terminal or ssh for example)
 
-2.  To turn off Kitra push the power button for 8 seconds until you hear the beep sound stopping. If you hear a double-beep that means you released the button too soon.
+2.  To turn off Kitra520 push the power button for 8 seconds until you hear the beep sound stopping. If you hear a double-beep that means you released the button too soon.
 
 ## 11.0 KNOWN ISSUES
 
@@ -325,11 +325,11 @@ You may also be intrested in upgrading the to the lastest Kitra firmware, check 
 
 ## 12.0 NOTICES
 
-- The battery connector mounted on KITRA board is the Molex Pico-EZmate™ type. The connection has durability (mating cycles max) of maximum 10 cycles then use ON/OFF button for power off KITRA instead of unplug the battery.
+- The battery connector mounted on KITRA520 board is the Molex Pico-EZmate™ type. The connection has durability (mating cycles max) of maximum 10 cycles then use ON/OFF button for power off KITRA520 instead of unplug the battery.
 
-- The USB battery charger embedded in the KITRA 520 generate 400mA of constant current during the charging phase then consider this for active state power consumption analysis and for other battery selection (in case you want to use another battery)
+- The USB battery charger embedded in the KITRA520 520 generate 400mA of constant current during the charging phase then consider this for active state power consumption analysis and for other battery selection (in case you want to use another battery)
 
-- Lithium battery pack must be protected by external housing of the final product which KITRA board will be used
+- Lithium battery pack must be protected by external housing of the final product which KITRA520 board will be used
 
 ## 13.0 DISCLAIMERS
 

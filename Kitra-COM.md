@@ -15,7 +15,7 @@
     - [5.1.2 Get firmware version](#512-get-firmware-version)
     - [5.1.3 Start fw upgrade](#513-start-fw-upgrade)
     - [5.1.4 Reserved](#514-reserved)
-    - [5.1.5 Get kitra status](#515-get-kitra-status)
+    - [5.1.5 Get kitra520 status](#515-get-kitra-status)
     - [5.1.6 Kitra520 reset](#516-kitra520-reset)
     - [5.1.7 Kitra520 sleep](#517-kitra520-sleep)
   - [5.2 DIGITAL INPUT COMMAND](#52-digital-input-command)
@@ -82,7 +82,7 @@
     - [6.1.2 Acknoledgment](#612-acknoledgment)
     - [6.1.3 Error/Nack](#613-errornack)
     - [6.1.4 Get firmware version response](#614-get-firmware-version-response)
-    - [6.1.5 Get kitra status response](#615-get-kitra-status-response)
+    - [6.1.5 Get kitra520 status response](#615-get-kitra-status-response)
   - [6.2  DIGITAL INPUT COMMAND](#62--digital-input-command)
     - [6.2.1 Read state response](#621-read-state-response)
     - [6.2.2 State notification](#622-state-notification)
@@ -252,9 +252,9 @@ Sends mcu in fw upgrade phase (115200 bps).
 
 ### 5.1.4 Reserved
 
-### 5.1.5 Get kitra status
+### 5.1.5 Get kitra520 status
 
-Get kitra statuses, for example battery status.
+Get kitra520 statuses, for example battery status.
 
 | CMD    | TYPE        | CODE |
 |--------|-------------|------|
@@ -296,7 +296,7 @@ option not yet used.
 ### 5.2.1 Enable/Disable
 
 Enable or disable input pin by hardware.
-The kitra board has 5 input pins, the first 4 are the DI on the external connector (see schematics), the 5th is the power-button. If pressed for less then 4 seconds it can be used as user button.
+The kitra520 board has 5 input pins, the first 4 are the DI on the external connector (see schematics), the 5th is the power-button. If pressed for less then 4 seconds it can be used as user button.
 Disabling a pin cause loss of its configurations.
 
 | CMD         | TYPE        | CODE               |
@@ -1063,7 +1063,7 @@ CMD | TYPE | CODE
 
 Firmware version start from 0.
 
-### 6.1.5 Get kitra status response
+### 6.1.5 Get kitra520 status response
 
 CMD | TYPE | CODE
 --- | --- | ---
@@ -1073,7 +1073,7 @@ CMD | TYPE | CODE
 
 battery_mv is the battery voltage, with the provided battery you should read between 3400mV and 4300mV.
 
-Under 3400mV the kitra board should be turned off.
+Under 3400mV the kitra520 board should be turned off.
 
 ## 6.2  DIGITAL INPUT COMMAND
 ### 6.2.1 Read state response
