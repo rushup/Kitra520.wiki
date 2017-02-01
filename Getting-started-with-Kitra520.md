@@ -272,9 +272,8 @@ msg.headers = {
 
 };
 
-msg.payload = {"data":
-{
-"prox1": msg.payload},
+msg.payload = {
+"data": {"prox1": msg.payload},
 
 "sdid": "[YOUR_DEVICE_ID]",
 
