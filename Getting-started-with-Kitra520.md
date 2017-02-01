@@ -31,18 +31,18 @@ We recommend charging the battery of the kitra520 board before doing
 anything.
 
 The micro-usb reserved for charging is the one close to the battery
-wires (indicated in the picture above as BATTERY USB).When the battery
+wires (indicated in the picture above as BATTERY USB). When the battery
 is charged, battery LED will be off.
 
 -  All micro-usb cables must be unplugged
 
--  Plug onto Kitra520the Artik 520 IoT module.
+-  Plug onto Kitra520 the Artik 520 IoT module.
 
 -  Plug the antenna
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/getting-started-res/image1.5.jpg)
 
--  Plug the battery to the Kitra520board
+-  Plug the battery to the Kitra520 board
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/getting-started-res/image1.4.jpg)
 
@@ -135,9 +135,9 @@ should use it to redirect output or input of Kitra520 nodes.
 
 As you can see, nodes split in three categories:
 
--   *Kitra520 input: nodes used to handle Kitra520 to Artik messages*
+-   *Kitra520 input: nodes used to handle STM32 to Artik520 messages*
 
--   *Kitra520 output: nodes used to handle Artik to kitra520 messages*
+-   *Kitra520 output: nodes used to handle Artik520 to STM32 messages*
 
 -   *Kitra520 utility: not used for messages, may help to handle some
     sensor-typical calculations *
@@ -160,8 +160,7 @@ command.
 
 ### 5.1 Enable/Configure
 
-Drag into the flow an inject node, an output kitra520 enable node (in this
-example we are using a node used to enable a single rgb led) and a
+Drag into the flow an inject node, an output kitra520 led enable node and a
 serial output node.
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/getting-started-res/image6.png)
@@ -184,9 +183,6 @@ available in your Artik module
 
 ### 5.4 Set led color
 
-*There is no configuration for this peripheral, skipping to set its
-value (that will allow us to set the color too)*
-
 Drag another inject node and the led\_rgb\_set node and attach
 everything together:
 
@@ -196,8 +192,8 @@ Double click led\_rgb\_set node
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/getting-started-res/image10.png)
 
-Inset any 24bit hex color in the Color field and a value from 0 to 100
-for the intensity field.\
+Insert any 24bit hex color in the Color field and a value from 0 to 100
+for the intensity field.
 Leave autostart as enabled and press Ok.
 
 ### 5.5 Trying it out
@@ -212,7 +208,7 @@ Now click the button of the first inject node:
 
 Doing so, you will enable an rgb led but you will see nothing.
 
-Press now the other inject module and see what happens.
+Press now the other inject node and see what happens.
 
 ### 5.6 See kitra520 response
 
@@ -227,12 +223,7 @@ Re-deploy your flow and see kitra’s responses in the debug tab:
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/getting-started-res/image14.png)
 
-Receiving temperature, proximity or other values from Kitra520 the
-procedure is very similar, instead to attach the serial port input node
-to a debug node, attach it to a kitra520 input node instead.
-
-You will be able to see an example in the next chapter, showing you how
-to read a sensor value from Kitra520 and sending it to the Artik cloud.
+In the next chapter we will show you how to read a sensor value from Kitra520 and sending it to the Artik cloud.
 
 ## 6.0 PREPARING ARTIK.CLOUD
 
@@ -272,25 +263,26 @@ command, you will see that it has a lower value.
 
 3)  Double click on the function node, put the following code:
 
-*msg.headers = { *
+```json
+msg.headers = {
 
-*"Content-Type": "application/json", *
+"Content-Type": "application/json",
 
-*"Authorization": "Bearer \[YOUR\_DEVICE\_ID\]" *
+"Authorization": "Bearer [YOUR_AUTHORIZATION_TOKEN]"
 
-*};*
+};
 
-*msg.payload = {"data": *
+msg.payload = {"data":
+{
+"prox1": msg.payload},
 
-*{"prox1": msg.payload}, *
+"sdid": "[YOUR_DEVICE_ID]",
 
-*"sdid": "\[YOUR\_ID\]", *
+"type": "message"
+};
 
-*"type": "message" *
-
-*};*
-
-*return msg;*
+return msg;
+```
 
 1)  Press ok
 
