@@ -803,17 +803,15 @@ Request read of roll, pinch, yaw parameters. Values and not raw but filtered and
 
 Filter mask let you dedice to what raw value the enable field is applied, disabled fields on the response will be left empty. Filter mask is applied only during enable, during disable all notifications are removed. Every bit correspond to a field of the response, ordered as shown in the read raw response.
 
-| CMD                         | TYPE                | CODE                                |
-|-----------------------------|---------------------|-------------------------------------|
-| **id**                      | **INTEGER**         | 594                                 |
-| enable\_raw\_notification   | BOOLEAN             | 0                                   |
-| filter\_mask\_raw           | HEX INTEGER (16bit) | 3F                                  |
-| enable\_euler\_notification | INTEGER             | 0                                   |
-| sampling\_frequency         | INTEGER (Hz)        | 10                                  |
-| notification\_mask          | HEX INTEGER (16bit) | 0                                   |
-<!--bug
-| full\_scale                 | INTEGER             | 0                                   |
--->
+| CMD                         | TYPE                | CODE  | FW   |
+|-----------------------------|---------------------|-------|------|
+| **id**                      | **INTEGER**         | 594   | V0   |
+| enable\_raw\_notification   | BOOLEAN             | 0     | V0   |
+| filter\_mask\_raw           | HEX INTEGER (16bit) | 3F    | V0   |
+| enable\_euler\_notification | INTEGER             | 0     | V0   |
+| sampling\_frequency         | INTEGER (Hz)        | 10    | V0   |
+| notification\_mask          | HEX INTEGER (16bit) | 0     | V0   |
+| full\_scale                 | INTEGER             | 0     | V1E1 |
 
 sampling\_frequency can be between 1 and 100.
 
@@ -912,14 +910,18 @@ Read sensor value or values. Values aren't raw.
 
 Enable notification or threshold notification for a certain sensor.
 
-| CMD                                    | TYPE         | CODE                             |
-|----------------------------------------|--------------|----------------------------------|
-| **id**                                 | **INTEGER**  | 5103                             |
-| enabled                                | INTEGER      | 0                                |
-| sensor                                 | INTEGER      | 2                                |
-| notification\_threshold\_up\_enabled   | BOOLEAN      | 0                                |
-| notification\_threshold\_down\_enabled | BOOLEAN      | 0                                |
-| threshold\_value                       | FLOAT        | 45                               |
+| CMD                                    | TYPE         | CODE    | FW   |
+|----------------------------------------|--------------|---------|------|
+| **id**                                 | **INTEGER**  | 5103    | V0   |
+| enabled                                | INTEGER      | 0       | V0   |
+| sensor                                 | INTEGER      | 2       | V1E1 |
+| notification\_threshold\_up\_enabled   | BOOLEAN      | 0       | V1E1 |
+| notification\_threshold\_down\_enabled | BOOLEAN      | 0       | V1E1 |
+| threshold\_value                       | FLOAT        | 45      | V1E1 |
+| notification\_freq                     | INTEGER (ms) | 100     | V1E1 |
+
+notification\_freq is global.
+
 
 ## 5.11 MICROPHONE COMMAND
 
@@ -1025,7 +1027,7 @@ CMD | TYPE | CODE
 --- | --- | ---
 **id** | **INTEGER** | 611
 
-### 6.1.2 Acknoledgment
+### 6.1.2 Acknowledgment
 Message sent as response to a non-polling command.
 
 CMD | TYPE | CODE
