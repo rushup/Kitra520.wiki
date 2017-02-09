@@ -20,7 +20,7 @@ sudo umount -l /media/image
 
 Now shutdown Artik and Kitra520 (if you are stuck just keep the user button pressed for around 8 seconds, until you hear the beep sound stopping) leaving the debug usb cable connected.
 
-Plug the battery usb cable to the pc, this will be used as OTG to flash the new device tree.
+Plug the battery usb cable to the pc, this will be used as OTG to flash the new rootfs.
 
 Power on Kitra520 by pressing the user button for 2 seconds and press ENTER to get into the u-boot prompt.
 
