@@ -87,15 +87,17 @@ $ dnf install node
 
 $ dnf install npm
 
+$ npm cache clean -f #to download last nodejs version
+
+$ npm install -g n #to download last nodejs version
+
+$ n stable #to download last nodejs version
+
+$ reboot #required for upgrade
+
 $ npm install -g node-red
 
-$ npm install -g node-red-contrib-kitra
 ```
-
-node-red-contrib-kitra is a node-red extenson to demonstrate kitra-com
-communication. Artik communicates with Kitra520 through a serial protocol
-(kitra-com) with NMEA-style protocol. For more informations check the
-Kitra-COM document.
 
 Check your ip address with *ifconfig wlan0* and write it down.
 
@@ -113,6 +115,18 @@ before, adding :1880 in the end.
 You should see something like this:
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/getting-started-res/image4.png)
+
+```
+Now select on the top-right menu "manage palette" and install these packages:
+
+- node-red-node-serial-port
+- node-red-contrib-kitra
+```
+
+node-red-contrib-kitra is a node-red extenson to demonstrate kitra-com
+communication. Artik communicates with Kitra520 through a serial protocol
+(kitra-com) that uses NMEA-style messages. For more informations check the
+Kitra-COM document.
 
 If you already know Node-RED you should notice that new nodes where
 added in the list, under kitra\_input and kitra\_output category.
