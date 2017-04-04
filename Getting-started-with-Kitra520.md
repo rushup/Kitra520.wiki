@@ -70,8 +70,7 @@ It's important to plug the debug usb cable AFTER you've powered on Kitra520 the 
 
 If you don't see any virtual COM port avaiable, try installing "FT232 Virtual COM port driver" provided in the "Software required" paragraph.
 
-If during the boot the system is stuck with an **"eth0: ff"** error, you have plugged an Artik  that has not been purchased with the Kitra520 board.
-To fix the issue we need to replace the dtb file, check the [*Replacing the device tree via fastboot*](https://github.com/rushup/kitra520/wiki/Replacing-the-device-tree-via-fastboot) guide.
+If during the boot the system is stuck with an **"eth0: ff"** error, you have to replace the dtb file, check the [*Replacing the device tree via fastboot*](https://github.com/rushup/kitra520/wiki/Replacing-the-device-tree-via-fastboot) guide.
 
 -   Guide for Wifi [*click here*](https://developer.artik.io/documentation/developer-guide/ethernet-wifi/wifi.html)
 

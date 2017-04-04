@@ -3,7 +3,7 @@
 
 ## Steps
 
-The lastest Artik image may get stuck with **"eth0: ff"** error during the system boot, to fix it we need to remove the ethernet controller from the device tree (ax88796c).
+Kernel startup may get stuck with **"eth0: ff"** error during the system boot, to fix it we need to remove the ethernet controller from the device tree (ax88796c).
 
 Download a fixed pre-build device tree [here](https://raw.githubusercontent.com/wiki/rushup/kitra/replacing-the-device-tree-via-fastboot-res/exynos3250-artik5-patched-kitra.dtb).
 
