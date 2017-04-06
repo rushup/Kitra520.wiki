@@ -118,7 +118,7 @@ You should see something like this:
 ```
 Now select on the top-right menu "manage palette" and install these packages:
 
-- node-red-node-serial-port
+- node-red-node-serialport
 - node-red-contrib-kitra
 ```
 
