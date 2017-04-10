@@ -48,7 +48,7 @@ is charged, battery LED will be off.
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/res/warning.png)  **IMPORTANT BATTERY SAFETY NOTE**
 
-Since the KITRA 520 board in continuous operation can generate an overheating of its surface, it is prohibited to attach the lithium battery directly to the surface of the electronic boards otherwise the battery could be damaged. It 'important to respect the temperature limits specified for both the battery and the KITRA 520.
+Since the KITRA 520 board in continuous operation can generate an overheating of its surface, it is prohibited to attach the lithium battery directly to the surface of the electronic boards otherwise the battery could be damaged. It's important to respect the temperature limits specified for both the battery and the KITRA 520.
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/res/warning.png)  **IMPORTANT SAFETY NOTE**
 
