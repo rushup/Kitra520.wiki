@@ -38,7 +38,15 @@ is charged, battery LED will be off.
 
 -  Plug onto Kitra520 the Artik 520 IoT module.
 
--  Plug the antenna
+-  Plug the antennas
+
+   -  **Caution**: Do not apply power (enable) the radio chips before connecting antennas or dam-
+
+   age to the chip may result. 
+
+   -  **5GHz Wi-Fi prescription**: In the frequency band 5150-5350 MHz, the use of the KITRA 520
+
+   with Wi-Fi wireless communications are restricted to indoor use only.
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/getting-started-res/image1.5.jpg)
 
