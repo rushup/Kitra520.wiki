@@ -3,7 +3,7 @@
 
 ## Summary
 
-The default Artik image doesn't probivide support for audio, camera, display and touch capabilities of the Kitra520 board, so we must patch the kernel.
+The default Artik image doesn't provide support for audio, camera, display and touch capabilities of the Kitra520 board, so we must patch the kernel.
 
 Currently we provide a patch for kernel 3.10 (artik-os-release-1.1.0) and pre-built binaries [here](https://github.com/rushup/Kitra520/tree/master/Kernel%20release/artik_os_1.1.0)
 
