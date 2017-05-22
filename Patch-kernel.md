@@ -7,6 +7,8 @@ The default Artik image doesn't provide support for audio, camera, display and t
 
 Currently we provide a patch for kernel 3.10 (artik-os-release-1.1.0) and pre-built binaries [here](https://github.com/rushup/Kitra520/tree/master/Kernel%20release/artik_os_1.1.0)
 
+Kernel drivers were developed by [Kalpa srl](https://www.artik.io/partners/kalpa-srl)
+
 ## Flash pre-built binaries
 
 Now shutdown Artik and Kitra (if you are stuck just keep the user button pressed for around 8 seconds, until you hear the beep sound stopping) leaving the debug usb cable connected.
@@ -63,7 +65,6 @@ Now build the kernel following linux-artik official guide.
 https://developer.artik.io/documentation/developer-guide/update-image/usb-update.html
 
 ## DISCLAIMERS
-## 4.0 DISCLAIMERS
 
 Products and specifications discussed herein are for reference purposes only. All information discussed herein is provided on an "AS IS" basis, without warranties of any kind. This document and all information discussed herein remain the sole and exclusive property of Rush Up. No license of any patent, copyright, mask work, trademark or any other intellectual property right is granted by one party to the other party under this document, by implication, estoppel or other-wise. 
 Rush Up products are not intended for use in life support, critical care, medical, safety equipment, or similar applications where product failure could result in loss of life or personal or physical harm, or any military or defense application, or any governmental procurement to which special terms or provisions may apply. For updates or additional information about Rush Up products, contact Rush Up office. All brand names, trademarks and registered trademarks belong to their respective owners.
