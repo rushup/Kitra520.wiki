@@ -51,10 +51,9 @@ patch -d artik_os_1.1.0/linux-artik -p0 < kitra520-linux-artik-release-artik520-
 Now build the kernel following linux-artik official guide.
 
 
+## Reference:
 
-Reference:
-
-https://developer.artik.io/documentation/developer-guide/update-image/usb-update.html (you don't need to flash zImage and modules).
+https://developer.artik.io/documentation/developer-guide/update-image/usb-update.html
 
 ## DISCLAIMERS
 ## 4.0 DISCLAIMERS
