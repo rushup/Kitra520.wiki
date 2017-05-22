@@ -38,6 +38,13 @@ fastboot flash modules modules.img
 fastboot reboot
 ```
 
+On artik:
+
+```
+depmod -a
+reboot
+```
+
 ## Patch the kernel
 
 On linux:
