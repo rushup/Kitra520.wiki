@@ -1,0 +1,67 @@
+## Software required
+- Fastboot tools [here](http://lifehacker.com/the-easiest-way-to-install-androids-adb-and-fastboot-to-1586992378)
+
+## Summary
+
+The default Artik image doesn't probivide support for audio, camera, display and touch capabilities of the Kitra520 board, so we must patch the kernel.
+
+Currently we provide a patch for kernel 3.10 (artik-os-release-1.1.0) and pre-built binaries [here](https://github.com/rushup/Kitra520/tree/master/Kernel%20release/artik_os_1.1.0)
+
+## Flash pre-built binaries
+
+Now shutdown Artik and Kitra (if you are stuck just keep the user button pressed for around 8 seconds, until you hear the beep sound stopping) leaving the debug usb cable connected.
+
+Plug the battery usb cable to the pc, this will be used as OTG to flash the new device tree.
+
+Power on Kitra by pressing the user button for 2 seconds and press ENTER to get into the u-boot prompt.
+
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/replacing-the-device-tree-via-fastboot-res/u-boot-prompt.png)
+
+type *fastboot*
+
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/replacing-the-device-tree-via-fastboot-res/u-boot-fastboot.png)
+
+On linux:
+```
+sudo fastboot flash dtb exynos3250-artik5.dtb
+sudo fastboot flash kernel zImage
+sudo fastboot flash modules modules.img
+sudo fastboot reboot
+```
+
+On windows:
+```
+cd %SystemDrive%\adb
+fastboot flash dtb exynos3250-artik5.dtb
+fastboot flash kernel zImage
+fastboot flash modules modules.img
+fastboot reboot
+```
+
+## Patch the kernel
+
+On linux:
+```
+wget https://github.com/SamsungARTIK/build-artik/archive/release/artik520/artik_os_1.1.0.tar.gz
+wget https://github.com/rushup/Kitra520/raw/master/Kernel%20release/artik_os_1.1.0/kitra520-linux-artik-release-artik520-artik_os_1.1.0.patch
+tar -xf artik_os_1.1.0.tar.gz
+patch -d artik_os_1.1.0/linux-artik -p0 < kitra520-linux-artik-release-artik520-artik_os_1.1.0.patch
+```
+
+Now build the kernel following linux-artik official guide.
+
+
+
+Reference:
+
+https://developer.artik.io/documentation/developer-guide/update-image/usb-update.html (you don't need to flash zImage and modules).
+
+## DISCLAIMERS
+## 4.0 DISCLAIMERS
+
+Products and specifications discussed herein are for reference purposes only. All information discussed herein is provided on an "AS IS" basis, without warranties of any kind. This document and all information discussed herein remain the sole and exclusive property of Rush Up. No license of any patent, copyright, mask work, trademark or any other intellectual property right is granted by one party to the other party under this document, by implication, estoppel or other-wise. 
+Rush Up products are not intended for use in life support, critical care, medical, safety equipment, or similar applications where product failure could result in loss of life or personal or physical harm, or any military or defense application, or any governmental procurement to which special terms or provisions may apply. For updates or additional information about Rush Up products, contact Rush Up office. All brand names, trademarks and registered trademarks belong to their respective owners.
+Rush Up is a trademark of FAE srl and FAE++ srl.
+Products and specifications discussed herein are for reference purposes only. All information discussed herein is provided on an "AS IS" basis, without warranties of any kind. This document and all information discussed herein remain the sole and exclusive property of Rush Up. No license of any patent, copyright, mask work, trademark or any other intellectual property right is granted by one party to the other party under this document, by implication, estoppel or other-wise. 
+Rush Up products are not intended for use in life support, critical care, medical, safety equipment, or similar applications where product failure could result in loss of life or personal or physical harm, or any military or defense application, or any governmental procurement to which special terms or provisions may apply. For updates or additional information about Rush Up products, contact Rush Up office. All brand names, trademarks and registered trademarks belong to their respective owners.
+Rush Up is a trademark of FAE srl and FAE++ srl.
