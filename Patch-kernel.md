@@ -65,7 +65,7 @@ Now build the kernel following linux-artik official guide.
 
 **Mipi Display**: [PA320320A](https://www.texim-europe.com/product/PA320320A-PTK)
 
-**Touch**: ft5x06 controller is supported, check the datasheet find more information about the custom connector
+**Touch**: ft5x06 controller is supported, check Kitra520's datasheet to find more information about the custom connector
 
 **Speakers**: Suggested load resistor is 8 Ohm. For detailed specification check TS2012EIJT datasheet. 
 Too much consuption may lock Kitra520 due to current limitation.
