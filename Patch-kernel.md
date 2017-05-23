@@ -68,7 +68,7 @@ Now build the kernel following linux-artik official guide.
 **Touch**: ft5x06 controller is supported, check Kitra520's datasheet to find more information about the custom connector
 
 **Speakers**: Suggested load resistor is 8 Ohm. For detailed specification check TS2012EIJT datasheet. 
-Too much consuption may lock Kitra520 due to current limitation.
+Too much consumption may lock Kitra520 due to current limitation.
 
 
 ## Reference:
