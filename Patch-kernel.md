@@ -59,6 +59,17 @@ patch -d artik_os_1.1.0/linux-artik -p0 < kitra520-linux-artik-release-artik520-
 
 Now build the kernel following linux-artik official guide.
 
+## Multimedia device working out of the box
+
+**Mipi Camera**: [OV5640](https://www.leopardimaging.com/LI-OV5640-MIPI-AF.html)
+
+**Mipi Display**: [PA320320A](https://www.texim-europe.com/product/PA320320A-PTK)
+
+**Touch**: ft5x06 controller is supported, check the datasheet find more information about the custom connector
+
+**Speakers**: Suggested load resistor is 8 Ohm. For detailed specification check TS2012EIJT datasheet. 
+Too much consuption may lock Kitra520 due to current limitation.
+
 
 ## Reference:
 
