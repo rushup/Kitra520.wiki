@@ -925,22 +925,44 @@ notification\_freq is global.
 
 ## 5.11 MICROPHONE COMMAND
 
+Sampling and Beamforming supported only from version V1E2.
+
 ### 5.11.1 Enable/Disable
 
 Enable disable microphones.
 
-| CMD                   | TYPE                   | CODE       |
-|-----------------------|------------------------|------------|
-| **id**                | **INTEGER**            | 5111       |
-| **mode**              | **INTEGER**            | 0          |
-| **filter\_mask**      | **HEX INTEGER (8bit)** | 0x04       |
-| notification\_enabled | BOOLEAN                |            |
-| noti\_freq            | INTEGER (ms)           | 2000       |
+| CMD                       | TYPE                   | CODE       |
+|---------------------------|------------------------|------------|
+| **id**                    | **INTEGER**            | 5111       |
+| **mode**                  | **INTEGER**            | 0          |
+| **mic\_out\_sel\_1\_2**   | **HEX INTEGER (8bit)** | 0x04       |
+| notification\_enabled     | BOOLEAN                | 1          |
+| noti\_freq                | INTEGER (ms)           | 2000       |
+| bf\_alg\_type             | INTEGER                | 2000       |
+| bf\_gain                  | INTEGER                | 2000       |
 
 | mode    | description |
 |---------|-------------|
 | 0       | Off         |
 | 1       | Localization|
+| 2       | Sampling    |
+| 3       | Beamforming |
+
+**mic\_out\_sel\_1\_2** is mandatory for sampling or beamforming. Defines stereo or mono streaming by checking the first 4 bits
+and the last 4 bits to identifiy the two microphone we want to record.
+A zero value means no microphone (can be used for mono streaming).
+
+Ex. 0x14 for first and third microphones.
+
+| bf\_alg\_type    | description       |
+|------------------|-------------------|
+| 0                | Cardioid basic    |
+| 1                | Cardioid denoise  |
+
+**bf\_alg\_type** and **bf\_gain are** mandatory for beamforming.
+
+**Note**: Beamforming and Sampling require very high baud rate, suggested speed is 1Mbit.
+
 
 ### 5.11.2 Get localization angle
 
@@ -950,7 +972,40 @@ Localization mode must be enabled.
 |--------|-------------|------|
 | **id** | **INTEGER** | 5112 |
 
-## 5.12 RESERVED
+## 5.12 NEOPIXEL COMMAND
+
+Supported from firmware V1E2.
+
+### 5.12.1 Enable/Disable
+
+| CMD         | TYPE        | CODE                   |
+|-------------|-------------|------------------------|
+| **id**      | **INTEGER** | 5121                   |
+| **enabled** | **BOOLEAN** | 0                      |
+| **nleds**   | **BOOLEAN** | 1                      |
+
+**Note:** To drive more then one led use an external supply.
+
+### 5.12.2 Set
+
+| CMD           | TYPE                    | CODE                 |
+|---------------|-------------------------|----------------------|
+| **id**        | **INTEGER**             | 5122                 |
+| **pin**       | **INTEGER**             | 0                    |
+| **color**     | **HEX INTEGER (32bit)** | 0xFF0000             |
+| **intensity** | **INTEGER (%)**         | 100                  |
+| autostart     | INTEGER                 | 1                    |
+
+A pin value of 0 means all leds.
+
+### 5.12.3 Change mode
+
+Use this command to apply multiple set commands in a single shot.
+
+| CMD           | TYPE                    | CODE                 |
+|---------------|-------------------------|----------------------|
+| **id**        | **INTEGER**             | 5123                 |
+| **mode**      | **INTEGER**             | 1                    |
 
 ## 5.13 RESERVED
 
