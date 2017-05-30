@@ -3,9 +3,11 @@
 
 ## Summary
 
-The default Artik image doesn't probivide support for audio, camera, display and touch capabilities of the Kitra520 board, so we must patch the kernel.
+The default Artik image doesn't provide support for audio, camera, display and touch capabilities of the Kitra520 board, so we must patch the kernel.
 
 Currently we provide a patch for kernel 3.10 (artik-os-release-1.1.0) and pre-built binaries [here](https://github.com/rushup/Kitra520/tree/master/Kernel%20release/artik_os_1.1.0)
+
+Kernel drivers were developed by [Kalpa srl](https://www.artik.io/partners/kalpa-srl)
 
 ## Flash pre-built binaries
 
@@ -38,6 +40,13 @@ fastboot flash modules modules.img
 fastboot reboot
 ```
 
+On artik:
+
+```
+depmod -a
+reboot
+```
+
 ## Patch the kernel
 
 On linux:
@@ -50,14 +59,23 @@ patch -d artik_os_1.1.0/linux-artik -p0 < kitra520-linux-artik-release-artik520-
 
 Now build the kernel following linux-artik official guide.
 
+## Multimedia device working out of the box
+
+**Mipi Camera**: [OV5640](https://www.leopardimaging.com/LI-OV5640-MIPI-AF.html)
+
+**Mipi Display**: [PA320320A](https://www.texim-europe.com/product/PA320320A-PTK)
+
+**Touch**: ft5x06 controller is supported, check Kitra520's datasheet to find more information about the custom connector
+
+**Speakers**: Suggested load resistor is 8 Ohm. For detailed specification check TS2012EIJT datasheet. 
+Too much consumption may lock Kitra520 due to current limitation.
 
 
-Reference:
+## Reference:
 
-https://developer.artik.io/documentation/developer-guide/update-image/usb-update.html (you don't need to flash zImage and modules).
+https://developer.artik.io/documentation/developer-guide/update-image/usb-update.html
 
 ## DISCLAIMERS
-## 4.0 DISCLAIMERS
 
 Products and specifications discussed herein are for reference purposes only. All information discussed herein is provided on an "AS IS" basis, without warranties of any kind. This document and all information discussed herein remain the sole and exclusive property of Rush Up. No license of any patent, copyright, mask work, trademark or any other intellectual property right is granted by one party to the other party under this document, by implication, estoppel or other-wise. 
 Rush Up products are not intended for use in life support, critical care, medical, safety equipment, or similar applications where product failure could result in loss of life or personal or physical harm, or any military or defense application, or any governmental procurement to which special terms or provisions may apply. For updates or additional information about Rush Up products, contact Rush Up office. All brand names, trademarks and registered trademarks belong to their respective owners.
