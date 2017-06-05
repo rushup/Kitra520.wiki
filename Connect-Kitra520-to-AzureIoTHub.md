@@ -10,8 +10,6 @@
 
 - [Provision your device and get its credentials](https://catalog.azureiotsuite.com/docs?title=Azure/azure-iot-device-ecosystem/manage_iot_hub)
 
-![](https://raw.githubusercontent.com/wiki/rushup/kitra/azure-res/azure-3.png)
-
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/azure-res/azure-4.png)
 
 
