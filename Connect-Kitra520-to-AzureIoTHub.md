@@ -24,7 +24,7 @@ Import the node-red example [test_env_azure.json](https://github.com/rushup/node
 
 Click on the "Azure IoT Hub" node and fill "Connection string" with the one of the device you created in the provisioning step.
 
-You may also select on of the following protocols:
+You may also select one of the following protocols:
 - mqtt
 - amqp
 - http
