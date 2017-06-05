@@ -3,16 +3,16 @@
 ## 1.0 Requirements
 - [Setup your IoT hub](https://catalog.azureiotsuite.com/docs?title=Azure/azure-iot-device-ecosystem/setup_iothub)
 
-![](https://raw.githubusercontent.com/wiki/rushup/kitra/cayenne-res/azure-1.png)
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/azure-res/azure-1.png)
 
-![](https://raw.githubusercontent.com/wiki/rushup/kitra/cayenne-res/azure-2.png)
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/azure-res/azure-2.png)
 
 
 - [Provision your device and get its credentials](https://catalog.azureiotsuite.com/docs?title=Azure/azure-iot-device-ecosystem/manage_iot_hub)
 
-![](https://raw.githubusercontent.com/wiki/rushup/kitra/cayenne-res/azure-3.png)
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/azure-res/azure-3.png)
 
-![](https://raw.githubusercontent.com/wiki/rushup/kitra/cayenne-res/azure-4.png)
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/azure-res/azure-4.png)
 
 
 - Install all the tools of the [Getting started guide](https://github.com/rushup/kitra520/wiki/Getting-started-with-Kitra520)
@@ -22,7 +22,7 @@
 
 Import the node-red example [test_env_azure.json](https://github.com/rushup/node-red-contrib-kitra-examples/blob/master/V1/test_env_azure.json)
 
-![](https://raw.githubusercontent.com/wiki/rushup/kitra/cayenne-res/azure-5.png)
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/azure-res/azure-5.png)
 
 Click on the "Azure IoT Hub" node and fill "Connection string" with the one of the device you created in the provisioning step.
 
@@ -44,12 +44,12 @@ iothub-explorer login <iot-hub-connection-string>
 iothub-explorer monitor-events <device name> --login <iot-hub-connection-string>
 ```
 
-![](https://raw.githubusercontent.com/wiki/rushup/kitra/cayenne-res/azure-6.png)
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/azure-res/azure-6.png)
 
 We can also receive action, go to the Azure portal and select your device.
 Write"LEDON" on the message body field and press "Send message"
 
-![](https://raw.githubusercontent.com/wiki/rushup/kitra/cayenne-res/azure-7.png)
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/azure-res/azure-7.png)
 
 You will see the 4 leds on the Kitra board turning white.
 Doing the same with "LEDOFF" will turn them off.
