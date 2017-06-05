@@ -54,7 +54,7 @@ On linux:
 wget https://github.com/SamsungARTIK/build-artik/archive/release/artik520/artik_os_1.1.0.tar.gz
 wget https://github.com/rushup/Kitra520/raw/master/Kernel%20release/artik_os_1.1.0/kitra520-linux-artik-release-artik520-artik_os_1.1.0.patch
 tar -xf artik_os_1.1.0.tar.gz
-patch -d artik_os_1.1.0/linux-artik -p0 < kitra520-linux-artik-release-artik520-artik_os_1.1.0.patch
+patch -d linux-artik-release-artik520-artik_os_1.1.0 -p0 < kitra520-linux-artik-release-artik520-artik_os_1.1.0.patch
 ```
 
 Now build the kernel following linux-artik official guide.
