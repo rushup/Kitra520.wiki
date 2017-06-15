@@ -16,7 +16,7 @@
 - Install all the tools of the [Getting started guide](https://github.com/rushup/kitra520/wiki/Getting-started-with-Kitra520)
 - Install **node-red-contrib-azureiothubnode** from the palette of Node-red
 
-## 2.0 Create the device
+## 2.0 Import the sample
 
 Import the node-red example [test_env_azure.json](https://github.com/rushup/node-red-contrib-kitra-examples/blob/master/V1/test_env_azure.json)
 
@@ -24,7 +24,7 @@ Import the node-red example [test_env_azure.json](https://github.com/rushup/node
 
 Click on the "Azure IoT Hub" node and fill "Connection string" with the one of the device you created in the provisioning step.
 
-You may also select on of the following protocols:
+You may also select one of the following protocols:
 - mqtt
 - amqp
 - http

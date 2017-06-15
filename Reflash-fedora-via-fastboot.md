@@ -1,9 +1,17 @@
 ## Software required
+- Linux OS
 - Fastboot tools [here](http://lifehacker.com/the-easiest-way-to-install-androids-adb-and-fastboot-to-1586992378)
 
 ## Steps
 
-Download the lastest Artik image [here](https://developer.artik.io/downloads) and extract the *rootfs.tar.gz* file from the image, you can find it by opening the image with an archive manager and opening the third nested image (2.img).
+Download the lastest Artik image [here](https://developer.artik.io/downloads) and extract the *rootfs.tar.gz* file from the image. 
+
+To do it mount the image and get it in the rootfs partition.
+
+```
+mkdir /media/artikimg
+mount -o loop artik.img /media/artikimg
+```
 
 Run
 ```
