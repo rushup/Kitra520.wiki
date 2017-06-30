@@ -23,6 +23,7 @@
 
 ### 2.2 Software required
 
+-   An Artik520 running with Fedora OS
 -   FT232 Virtual COM port driver (http://www.ftdichip.com/Drivers/D2XX.htm)
 
 ### 2.3 First setup
