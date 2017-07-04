@@ -44,12 +44,6 @@ On linux:
 sudo fastboot flash rootfs rootfs.img
 ```
 
-On windows:
-```
-cd %SystemDrive%\adb
-fastboot flash rootfs rootfs.img
-```
-
 Reference:
 
 https://developer.artik.io/documentation/developer-guide/update-image/usb-update.html
