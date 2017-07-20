@@ -1,45 +1,3 @@
-## PLUG THE DISPLAY
-
-**Supported model**: [PA320320A](https://www.texim-europe.com/product/PA320320A-PTK)
-
-1) Power off the Kitra520 board
-
-2) Prepare the display and the Kitra520 board with Artik520 mounted
-
-![display_s1](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/display-s1.png)
-
-![display_s2](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/display-s2.png)
-
-3) Gently plug the connector on the board
-
-![display_s3](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/display-s3.png)
-
-**Note**: The connector is not polarized, be sure to connect the display like in the picture or you will damage the display and the board.
-
-## PLUG THE CAMERA
-
-**Supported model**: [OV5640](https://www.leopardimaging.com/LI-OV5640-MIPI-AF.html)
-
-1) Power off the Kitra520 board
-
-2) Prepare the Kitra520 board and the camera
-
-![camera_s1](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/camera-s1.png)
-
-![camera_s2](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/camera-s2.png)
-
-2) Gently plug the connector on the board
-
-![camera_s3](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/camera-s3.png)
-
-![camera_s3](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/camera-s4.png)
-
-**Note**: The connector is not polarized, be sure to connect the display like in the picture or you will damage the display and the board.
-
-
-
-## OTHER DEVICES
-
 To connect external devices KITRA 520 has two side connectors, as show below:
 
 **FUNCTIONAL NOTES ON EXPANSION CONNECTOR LINES**
@@ -51,12 +9,17 @@ To connect external devices KITRA 520 has two side connectors, as show below:
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/external-connectors.png)
 
-**IMPORTAN NOTE 1**
+**IMPORTAN NOTE **
 *USART2 can be used as serial COM in boot mode for STM32F411 when BOOT0 pin is at 3,3V level after power on. If pin BOOT0 is low level (0V) after power on, USART2 can be used as normal serial COM. Please, don’t use this port for KITRA-COM firmware upgrade, follow the dedicated procedure using Samsung ARTIK 520 script. The specific process for MCU firmware upgrade in case of a new KITRA-COM release is defined by a specific document that can be found on: https://github.com/rushup/kitra520/wiki/Firmware-upgrade*
-
-**IMPORTAN NOTE 2**
-*All the multimedia devices need a kernel update to work. Please follow the [Patch kernel guide](https://github.com/rushup/Kitra520/wiki/Patch-kernel).*
 
 
 
 For more information check the Kitra520 datasheet.
+
+
+
+## DISCLAIMERS
+
+Products and specifications discussed herein are for reference purposes only. All information discussed herein is provided on an "AS IS" basis, without warranties of any kind. This document and all information discussed herein remain the sole and exclusive property of Rush Up. No license of any patent, copyright, mask work, trademark or any other intellectual property right is granted by one party to the other party under this document, by implication, estoppel or other-wise. 
+Rush Up products are not intended for use in life support, critical care, medical, safety equipment, or similar applications where product failure could result in loss of life or personal or physical harm, or any military or defense application, or any governmental procurement to which special terms or provisions may apply. For updates or additional information about Rush Up products, contact Rush Up office. All brand names, trademarks and registered trademarks belong to their respective owners.
+Rush Up is a trademark of FAE srl and FAE++ srl.

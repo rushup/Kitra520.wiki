@@ -61,9 +61,9 @@ Now build the kernel following linux-artik official guide.
 
 ## Multimedia device working out of the box
 
-**Mipi Camera**: [OV5640](https://www.leopardimaging.com/LI-OV5640-MIPI-AF.html)
+**Mipi Camera**: [LI-OV5640-MIPI-AF](http://www.mouser.it/ProductDetail/Leopard-Imaging/LI-OV5640-MIPI-AF/?qs=sRA8YyvQ14tIDirQ3FwDLw==)
 
-**Mipi Display**: [PA320320A](https://www.texim-europe.com/product/PA320320A-PTK)
+**Mipi Display**: [PA320320A](https://www.texim-europe.com/product/PA320320A-PTK), X163QLN01
 
 **Touch**: ft5x06 controller is supported, check Kitra520's datasheet to find more information about the custom connector
 
