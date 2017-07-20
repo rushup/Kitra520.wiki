@@ -6,13 +6,13 @@
 
 2) Prepare the display and the Kitra520 board with Artik520 mounted
 
-![display_s1](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/display_s1.jpg)
+![display_s1](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/display-s1.png)
 
-![display_s2](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/display_s2.jpg)
+![display_s2](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/display-s2.png)
 
 3) Gently plug the connector on the board
 
-![display_s3](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/display_s3.jpg)
+![display_s3](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/display-s3.png)
 
 **Note**: The connector is not polarized, be sure to connect the display like in the picture or you will damage the display and the board.
 
@@ -24,15 +24,15 @@
 
 2) Prepare the Kitra520 board and the camera
 
-![camera_s1](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/camera_s1.jpg)
+![camera_s1](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/camera-s1.png)
 
-![camera_s2](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/camera_s2.jpg)
+![camera_s2](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/camera-s2.png)
 
 2) Gently plug the connector on the board
 
-![camera_s3](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/camera_s3.jpg)
+![camera_s3](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/camera-s3.png)
 
-![camera_s3](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/camera_s4.jpg)
+![camera_s3](https://raw.githubusercontent.com/wiki/rushup/kitra/external-connectors-res/camera-s4.png)
 
 **Note**: The connector is not polarized, be sure to connect the display like in the picture or you will damage the display and the board.
 
