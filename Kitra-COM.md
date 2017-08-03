@@ -483,7 +483,7 @@ Enable or disable touch button. Disabling a pin cause loss of its configurations
 | **enabled** | **BOOLEAN** | 0                      |
 | sensivity   | INTEGER     | 20                     |
 
-sensivity can be between 0 and 255.
+sensivity can be between 0 (most sensitive) and 255 (less sensitive).
 
 ### 5.5.2 Read state
 
