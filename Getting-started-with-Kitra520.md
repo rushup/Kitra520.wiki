@@ -86,6 +86,7 @@ If you don't see any virtual COM port avaiable, try installing "FT232 Virtual CO
 If during the boot the system is stuck with an **"eth0: ff"** error, you have to replace the dtb file, check the [*Replacing the device tree via fastboot*](https://github.com/rushup/kitra520/wiki/Replacing-the-device-tree-via-fastboot) guide.
 
 -   Guide for Wifi [*click here*](https://developer.artik.io/documentation/developer-guide/ethernet-wifi/wifi.html)
+-   Bring ARTIK up-to-date [*click here*](https://developer.artik.io/documentation/artik/getting-started/up-to-date.html)
 
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/getting-started-res/image2.png)
 
