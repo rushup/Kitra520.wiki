@@ -2,7 +2,7 @@
 - Linux OS
 - Fastboot tools [here](http://lifehacker.com/the-easiest-way-to-install-androids-adb-and-fastboot-to-1586992378)
 
-## Steps
+## STEP 1
 
 Download the lastest Artik image [here](https://developer.artik.io/downloads) and extract the *rootfs.tar.gz* file from the image. 
 
@@ -25,6 +25,7 @@ Now copy all the content of the *rootfs.tar.gz* archive into that device.
 sudo umount -l /media/image
 ```
 
+## STEP 2
 
 Now shutdown Artik and Kitra520 (if you are stuck just keep the user button pressed for around 8 seconds, until you hear the beep sound stopping) leaving the debug usb cable connected.
 
