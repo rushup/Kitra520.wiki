@@ -20,12 +20,27 @@ type *fastboot*
 ![](https://raw.githubusercontent.com/wiki/rushup/kitra/replacing-the-device-tree-via-fastboot-res/u-boot-fastboot.png)
 
 
-On linux:
+On **linux**:
 ```
 sudo fastboot flash dtb *path_downloaded_dtb*
 ```
 
-On windows:
+On **windows**:
+
+First check if driver were installed correctly inside *Device Management*, if you see the following warning:
+
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/replacing-the-device-tree-via-fastboot-res/device_management.png)
+
+Then you need to select manually an Android ADB interface driver.
+
+Right click on Android 1.0 - > Update driver -> Find in my computer -> Choose from list!
+
+![](https://raw.githubusercontent.com/wiki/rushup/kitra/replacing-the-device-tree-via-fastboot-res/android_device.png)
+
+If you see something slightly different then "Android Device", like "SAMSUNG Android Device" or "ASUS Android device", they will work too.
+
+After that select any "ADB Interface".
+
 ```
 cd %SystemDrive%\adb
 fastboot flash dtb *path_downloaded_dtb*
