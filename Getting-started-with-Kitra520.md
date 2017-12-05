@@ -77,14 +77,44 @@ It's important to plug the debug usb cable AFTER you've powered on Kitra520 the 
 
 ## 3.0 COMMUNICATE WITH ARTIK
 
-### 3.1 Setup guides needed
+### 3.1 Connect the board
 
--   Guide for serial communication [*click here*](https://developer.artik.io/documentation/artik/getting-started/communicating-pc.html) (Press enter in the terminal to see if it is working).
+- Guide for serial communication [*click here*](https://developer.artik.io/documentation/artik/getting-started/communicating-pc.html) (Press enter in the terminal to see if it is working).
 
 If you don't see any virtual COM port avaiable, try installing "FT232 Virtual COM port driver" provided in the "Software required" paragraph.
 
 If during the boot the system is stuck with an **"eth0: ff"** error, you have to replace the dtb file, check the [*Replacing the device tree via fastboot*](https://github.com/rushup/kitra520/wiki/Replacing-the-device-tree-via-fastboot) guide.
 
+Connect to your Wi-Fi network:
+
+Run:
+`connmanctl`
+
+You will get a new '>' prompt.
+
+```
+>scan wifi
+>agent on
+>services
+>connect wifi_xxxx
+>quit
+```
+
+Update Fedora (may take up to 20 minutes):
+
+```
+sed -i 's|archive\.fedoraproject\.org\/pub|archives\.fedoraproject\.org\/pub\/archive|g' /etc/yum.repos.d/*
+dnf update
+dnf upgrade wpa_supplicant
+```
+
+Once the Wi-Fi is configured, you can connect with ssh from your PC. You can check your ip address with:
+
+`ifconfig wlan0`
+
+At next reboot the board will connect to the network by itself.
+
+Additional informations at:
 -   Guide for Wifi [*click here*](https://developer.artik.io/documentation/developer-guide/ethernet-wifi/wifi.html)
 -   Bring ARTIK up-to-date [*click here*](https://developer.artik.io/documentation/artik/getting-started/up-to-date.html)
 
@@ -94,7 +124,6 @@ If during the boot the system is stuck with an **"eth0: ff"** error, you have to
 
 You need to install node, npm, node-red and node-red-contrib-kitra.
 ```
-$ dnf update
 
 $ dnf install node
 
