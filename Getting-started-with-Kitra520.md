@@ -87,6 +87,8 @@ If during the boot the system is stuck with an **"eth0: ff"** error, you have to
 
 Connect to your Wi-Fi network:
 
+**Using connection manager**
+
 Run:
 `connmanctl`
 
@@ -100,7 +102,30 @@ You will get a new '>' prompt.
 >quit
 ```
 
-Update Fedora (may take up to 20 minutes):
+
+Once the Wi-Fi is configured, you can connect with ssh from your PC. You can check your ip address with:
+
+`ifconfig wlan0`
+
+At next reboot the board will connect to the network by itself.
+
+**Manual configuration**
+
+Do not do this if you already connected with a connection manager.
+
+```
+systemctl stop connman
+systemctl disable connman
+systemctl enable wpa_supplicant
+wpa_passphrase <SSID> <PASSWD> >> /etc/wpa_supplicant/wpa_supplicant.conf
+systemctl restart wpa_supplicant
+# wait some seconds
+iwconfig # check if <SSID> was joined
+dhclient wlan0 #Get valid ip address
+```
+At next reboot you will only need to run `dhclient wlan0`.
+
+**Update Fedora (may take up to 20 minutes)**
 
 ```
 sed -i 's|archive\.fedoraproject\.org\/pub|archives\.fedoraproject\.org\/pub\/archive|g' /etc/yum.repos.d/*
@@ -108,11 +133,6 @@ dnf update
 dnf upgrade wpa_supplicant
 ```
 
-Once the Wi-Fi is configured, you can connect with ssh from your PC. You can check your ip address with:
-
-`ifconfig wlan0`
-
-At next reboot the board will connect to the network by itself.
 
 Additional informations at:
 -   Guide for Wifi [*click here*](https://developer.artik.io/documentation/developer-guide/ethernet-wifi/wifi.html)
