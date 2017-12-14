@@ -16,6 +16,19 @@
 
 **Note**: The display connector is not polarized, pay attention to plug it into the board as indicated in the above picture, otherwise failure may occur.
 
+To show an image run:
+
+`ffmpeg -i /home/image.jpg -pix_fmt bgra -vf scale=320:320 -f fbdev /dev/fb0`
+
+
+Other useful commands:
+
+`echo -ne "\033[9;0]" >> /etc/issue  #d isable screen blank`
+
+`echo 0 > /sys/class/graphics/fbcon/cursor_blink # disable console cursor`
+
+`mplayer -vo fbdev2 -vf scale=320:320 /home/video.mp4 # play video`
+
 ## PLUG THE CAMERA
 
 **Supported model**: [LI-OV5640-MIPI-AF](http://www.mouser.it/ProductDetail/Leopard-Imaging/LI-OV5640-MIPI-AF/?qs=sRA8YyvQ14tIDirQ3FwDLw==)
@@ -36,12 +49,12 @@
 
 **Note**: The camera connector is not polarized, pay attention to plug it into the board as indicated in the above picture, otherwise failure may occur.
 
-
-
 **IMPORTAN NOTE**
 *All the multimedia devices need a kernel update to work. Please follow the [Patch kernel guide](https://github.com/rushup/Kitra520/wiki/Patch-kernel).*
 
+To take a picture run:
 
+`fswebcam -d /dev/video100 -r 640x480 -p YUYV -S 50 --no-banner /home/image.jpg`
 
 For more information check the Kitra520 datasheet.
 
