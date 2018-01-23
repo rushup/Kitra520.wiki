@@ -157,7 +157,7 @@ $ n stable #to download last nodejs version
 
 $ reboot #required for upgrade
 
-$ npm install -g node-red
+$ npm install -g --unsafe-perm node-red
 
 ```
 
