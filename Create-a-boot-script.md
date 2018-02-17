@@ -17,15 +17,13 @@ WantedBy=multi-user.target
 
 Now let's create the init.sh script that will be called after boot:
 
-`cd /root/`
-
-`vi init.sh`
+`vi ~/init.sh`
 
 ```
 #!/bin/sh
 touch /root/test.txt #create a file test after boot
 ```
 
-`chmod +x /root/init.sh`
+`chmod +x ~/init.sh`
 
 `systemctl enable mystartup.service`
