@@ -1,3 +1,5 @@
+# This guide has been deprecated, please follow [Install Fedora 24](https://github.com/rushup/Kitra520/wiki/Install-Fedora-24) instead
+
 ## Software required
 - Fastboot tools [here](http://lifehacker.com/the-easiest-way-to-install-androids-adb-and-fastboot-to-1586992378)
 
