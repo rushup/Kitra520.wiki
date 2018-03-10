@@ -68,7 +68,7 @@ fastboot flash env params.bin
 sudo fastboot reboot-bootloader
 
 timeout 4
-sudo fastboot oem format
+fastboot oem format
 
 timeout 4
 fastboot flash boot boot.img
