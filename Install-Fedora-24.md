@@ -65,7 +65,7 @@ fastboot flash bootloader u-boot.bin
 fastboot flash tzsw tzsw.bin
 fastboot flash env params.bin
 
-sudo fastboot reboot-bootloader
+fastboot reboot-bootloader
 
 timeout 4
 fastboot oem format
