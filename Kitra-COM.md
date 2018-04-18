@@ -844,12 +844,11 @@ The first 2 bits of the full scale fields indicate the full scale of the accelle
 | 1          | acc 4g       |
 | 2          | acc 8g       |
 | 3          | acc 16g      |
-| 0          | gyro 2g      |
-| 1          | gyro 4g      |
-| 2          | gyro 8g      |
-| 3          | gyro 16g     |
+| 0          | 245dps       |
+| 1          | 500dps       |
+| 2          | 2000dps      |
 
-Example: 0x05 (acc 4g and gyro 4g)
+Example: 0x05 (acc 4g and gyro 500dps)
 
 *V0 Note: gyro full scale is fixed for this firmware version.*
 
