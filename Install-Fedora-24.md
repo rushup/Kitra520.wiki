@@ -37,7 +37,7 @@ type *fastboot*
 
 ### On **linux**:
 ```
-sudo ./flash_all_by_fastboot.sh -c .
+sudo ./flash_all_by_fastboot.sh -o .
 ```
 
 ### On **windows**:
